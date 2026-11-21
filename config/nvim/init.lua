@@ -153,6 +153,7 @@ vim.pack.add({
   gh('hashivim/vim-terraform'),
   gh('ollykel/v-vim'),
   gh('chrisbra/csv.vim'),
+  gh('nvim-treesitter/nvim-treesitter'),
 
   -- Git
   gh('tpope/vim-fugitive'),
