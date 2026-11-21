@@ -99,7 +99,16 @@ map('i', '<C-C>',      '<Esc>')
 map('i', '<C-D>',      '<Del>')
 map('i', '<C-E>',      '<End>')
 map('i', '<C-F>',      '<Right>')
-map('i', '<Tab>',      '<C-x><C-u>')
+-- map('i', '<Tab>',      '<C-x><C-u>')
+map('i', '<Tab>', function()
+  if vim.fn.pumvisible() ~= 0 then
+    return vim.api.nvim_replace_termcodes('<C-n>', true, true, true)
+  elseif vim.bo.completefunc ~= '' then
+    return vim.api.nvim_replace_termcodes('<C-x><C-u>', true, true, true)
+  end
+  return vim.api.nvim_replace_termcodes('<Tab>', true, true, true)
+end, { expr = true })
+
 
 map('x', 'v',          '<C-V>')
 map('x', '<C-V>',      'v')
