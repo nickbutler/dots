@@ -35,3 +35,17 @@ vim.lsp.config.ruff = {
   cmd = { 'ruff', 'server' },
 }
 vim.lsp.enable('ruff')
+
+-- Godot: the editor serves the LSP; it must be running with the project open
+vim.lsp.config.gdscript = {
+  on_attach = on_attach,
+  cmd = vim.lsp.rpc.connect('127.0.0.1', 6005),
+  filetypes = { 'gdscript' },
+  root_markers = { 'project.godot' },
+}
+vim.lsp.enable('gdscript')
+
+-- Lets Godot open files in this nvim (see External editor setting)
+if vim.fn.filereadable('project.godot') == 1 then
+  pcall(vim.fn.serverstart, './godothost')
+end
