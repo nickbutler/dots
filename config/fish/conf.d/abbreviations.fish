@@ -31,6 +31,7 @@ abbr la l -a
 abbr md open -a /Applications/MacDown.app/
 abbr mk mkdir -p
 abbr mkrepo 'gh repo create (basename $PWD) --private --source=. --remote=origin --push'
+abbr gcl 'git clone (pbpaste)'
 abbr p bpython
 abbr pg pgcli
 abbr po poetry
