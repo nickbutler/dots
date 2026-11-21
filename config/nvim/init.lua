@@ -154,6 +154,7 @@ vim.pack.add({
 
   -- Markdown
   gh('dhruvasagar/vim-table-mode'),
+  gh('jghauser/follow-md-links.nvim'),
 
   -- Filetypes
   gh('slim-template/vim-slim'),
@@ -326,6 +327,7 @@ end, {})
 -- Autocmds
 vim.filetype.add({ extension = { fish = 'fish', ex = 'elixir' } })
 
+-- Link following (<CR> / double-click) lives in after/ftplugin/markdown.lua
 vim.api.nvim_create_autocmd('FileType', {
   pattern = 'markdown',
   callback = function() vim.opt_local.spell = true end,
