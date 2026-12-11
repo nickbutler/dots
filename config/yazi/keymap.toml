@@ -1,0 +1,9 @@
+[[mgr.prepend_keymap]]
+on   = "<C-e>"
+run  = "seek 1"
+desc = "Scroll preview down"
+
+[[mgr.prepend_keymap]]
+on   = "<C-y>"
+run  = "seek -1"
+desc = "Scroll preview up"
