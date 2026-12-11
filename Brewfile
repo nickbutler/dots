@@ -5,6 +5,7 @@ tap "homebrew/cask-drivers"
 tap "isacikgoz/taps"
 tap "microsoft/mssql-release", "https://github.com/Microsoft/homebrew-mssql-release"
 tap "keys-pub/tap"
+tap "qu8n/tap"
 
 # Formulas
 
@@ -58,6 +59,7 @@ brew "magic-wormhole"
 brew "mas"
 brew "maven"
 brew "mawk"
+brew "mddog"
 brew "moreutils"
 brew "msodbcsql17"
 brew "mssql-tools"
