@@ -1,7 +1,4 @@
 # Taps
-tap "homebrew/cask-fonts"
-tap "homebrew/cask-versions"
-tap "homebrew/cask-drivers"
 tap "isacikgoz/taps"
 tap "microsoft/mssql-release", "https://github.com/Microsoft/homebrew-mssql-release"
 tap "keys-pub/tap"
