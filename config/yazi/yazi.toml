@@ -13,4 +13,13 @@ desc = "Scroll preview up"
 
 [[plugin.prepend_previewers]]
 url = "*.md"
-run = 'piper -- CLICOLOR_FORCE=1 glow -w=$w -s=dark "$1"'
+run = "mddog"
+
+[[plugin.prepend_previewers]]
+url = "*.markdown"
+run = "mddog"
+
+# mddog renders a pane-sized PNG; yazi's default 600x900 cap would downscale it
+[preview]
+max_width = 4000
+max_height = 4000
