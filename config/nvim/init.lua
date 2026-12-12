@@ -177,7 +177,7 @@ vim.pack.add({
   gh('brenoprata10/nvim-highlight-colors'),
 
   -- Terminal / tmux
-  gh('nickbutler/vim-ranger'),
+  gh('mikavilpas/yazi.nvim'),
   gh('nickbutler/vim-tig'),
   gh('christoomey/vim-tmux-navigator'),
 
@@ -282,9 +282,11 @@ vim.api.nvim_create_autocmd('FileType', {
   callback = function() vim.opt_local.listchars:append({ tab = '  ' }) end,
 })
 
--- vim-ranger
-vim.g.ranger_on_exit = 'bw!'
-vim.g.ranger_open_mode = 'edit'
+-- yazi.nvim: replaces netrw, so `:e dir/` opens yazi
+vim.g.loaded_netrwPlugin = 1
+vim.api.nvim_create_autocmd('UIEnter', {
+  callback = function() require('yazi').setup({ open_for_directories = true }) end,
+})
 
 -- vim-tig
 vim.g.tig_executable = 'fish -c "tmuxpasskey dont tig status"'
@@ -334,7 +336,7 @@ vim.api.nvim_create_autocmd('FileType', {
 })
 
 vim.api.nvim_create_autocmd('FileType', {
-  pattern = { 'ranger', 'tig' },
+  pattern = { 'tig' },
   callback = function()
     vim.opt_local.showtabline = 0
     vim.opt_local.laststatus = 0

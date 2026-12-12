@@ -120,10 +120,6 @@
       "rev": "b0a5c76f86ea214ade36ab0b811e730c3f0add67",
       "src": "https://github.com/tpope/vim-rails"
     },
-    "vim-ranger": {
-      "rev": "055c3c6d95b10b073aad50ddcf364d1320752f84",
-      "src": "https://github.com/nickbutler/vim-ranger"
-    },
     "vim-repeat": {
       "rev": "65846025c15494983dafe5e3b46c8f88ab2e9635",
       "src": "https://github.com/tpope/vim-repeat"
@@ -155,6 +151,10 @@
     "vim-tmux-navigator": {
       "rev": "fb217852efb294a50a10507fc8d53709696b6e23",
       "src": "https://github.com/christoomey/vim-tmux-navigator"
+    },
+    "yazi.nvim": {
+      "rev": "a669e3fd2207483fcd7ded4431a5b1efa8eb55ba",
+      "src": "https://github.com/mikavilpas/yazi.nvim"
     }
   }
 }
