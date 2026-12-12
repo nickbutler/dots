@@ -1,6 +1,14 @@
 local M = {}
 
+-- Neovim's :terminal has no image protocol, so render text with glow there
+local GLOW = 'CLICOLOR_FORCE=1 glow -w=$w -s=dark "$1"'
+
 function M:peek(job)
+	if os.getenv("NVIM") then
+		job.args = { GLOW }
+		return require("piper"):peek(job)
+	end
+
 	local cache = ya.file_cache(job)
 	if not cache then
 		return
